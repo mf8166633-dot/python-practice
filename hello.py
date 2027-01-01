@@ -1,0 +1,3 @@
+name = "Mehak"
+print("Hello, my name is", name)
+print("I am learning Python")
